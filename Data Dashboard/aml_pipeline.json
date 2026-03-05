@@ -1,0 +1,12 @@
+{
+  "candidatos_ratio_multi": 3,
+  "candidatos_ratio_self": 3,
+  "total_candidatos_ratio": 6,
+  "confirmados_hybrid": 2,
+  "salidas": {
+    "aml_radar_ratio": "c:\\Users\\Administrador\\OneDrive - Nueve11\\Documentos\\nueve11\\Python\\Motor Riesgo\\reports\\aml_radar_ratio.xlsx",
+    "aml_cola_operativa_hybrid": "c:\\Users\\Administrador\\OneDrive - Nueve11\\Documentos\\nueve11\\Python\\Motor Riesgo\\reports\\aml_cola_operativa_hybrid.xlsx",
+    "aml_watchlist": "c:\\Users\\Administrador\\OneDrive - Nueve11\\Documentos\\nueve11\\Python\\Motor Riesgo\\reports\\aml_watchlist.xlsx",
+    "aml_pipeline_json": "C:\\Users\\Administrador\\OneDrive - Nueve11\\Documentos\\nueve11\\Python\\Motor Riesgo\\Data Dashboard\\aml_pipeline.json"
+  }
+}

@@ -1,0 +1,167 @@
+﻿{
+  "metadata": {
+    "nombre_motor": "MultiCuentaRiskEngine",
+    "version": "1.0.0",
+    "fecha_ejecucion": "2026-03-04T16:09:06",
+    "servidor": "DESKTOP-UACLROB",
+    "archivos_procesados": []
+  },
+  "resumen_ejecucion": {
+    "total_transacciones": 18,
+    "usuarios_analizados": 12,
+    "eventos_analizados": 6,
+    "tiempo_proceso_seg": null,
+    "ratio_sospecha_global": 0.333333
+  },
+  "estadisticas_riesgo": {
+    "multiusuario": {
+      "casos_totales": 3,
+      "por_nivel": {
+        "ALTO": 3,
+        "MEDIO": 0,
+        "BAJO": 0
+      }
+    },
+    "self_hedging": {
+      "casos_totales": 3,
+      "por_nivel": {
+        "ALTO": 3,
+        "MEDIO": 0,
+        "BAJO": 0
+      }
+    }
+  },
+  "top_usuarios_riesgo": [
+    {
+      "usuario_id": "501",
+      "casos_total": 1,
+      "casos_multiusuario": 1,
+      "casos_self_hedging": 0,
+      "eventos_involucrados": 1,
+      "tipos_riesgo": [
+        "multiusuario"
+      ]
+    },
+    {
+      "usuario_id": "502",
+      "casos_total": 1,
+      "casos_multiusuario": 1,
+      "casos_self_hedging": 0,
+      "eventos_involucrados": 1,
+      "tipos_riesgo": [
+        "multiusuario"
+      ]
+    },
+    {
+      "usuario_id": "503",
+      "casos_total": 1,
+      "casos_multiusuario": 1,
+      "casos_self_hedging": 0,
+      "eventos_involucrados": 1,
+      "tipos_riesgo": [
+        "multiusuario"
+      ]
+    },
+    {
+      "usuario_id": "511",
+      "casos_total": 1,
+      "casos_multiusuario": 1,
+      "casos_self_hedging": 0,
+      "eventos_involucrados": 1,
+      "tipos_riesgo": [
+        "multiusuario"
+      ]
+    },
+    {
+      "usuario_id": "512",
+      "casos_total": 1,
+      "casos_multiusuario": 1,
+      "casos_self_hedging": 0,
+      "eventos_involucrados": 1,
+      "tipos_riesgo": [
+        "multiusuario"
+      ]
+    },
+    {
+      "usuario_id": "513",
+      "casos_total": 1,
+      "casos_multiusuario": 1,
+      "casos_self_hedging": 0,
+      "eventos_involucrados": 1,
+      "tipos_riesgo": [
+        "multiusuario"
+      ]
+    },
+    {
+      "usuario_id": "521",
+      "casos_total": 1,
+      "casos_multiusuario": 1,
+      "casos_self_hedging": 0,
+      "eventos_involucrados": 1,
+      "tipos_riesgo": [
+        "multiusuario"
+      ]
+    },
+    {
+      "usuario_id": "522",
+      "casos_total": 1,
+      "casos_multiusuario": 1,
+      "casos_self_hedging": 0,
+      "eventos_involucrados": 1,
+      "tipos_riesgo": [
+        "multiusuario"
+      ]
+    },
+    {
+      "usuario_id": "523",
+      "casos_total": 1,
+      "casos_multiusuario": 1,
+      "casos_self_hedging": 0,
+      "eventos_involucrados": 1,
+      "tipos_riesgo": [
+        "multiusuario"
+      ]
+    },
+    {
+      "usuario_id": "601",
+      "casos_total": 1,
+      "casos_multiusuario": 0,
+      "casos_self_hedging": 1,
+      "eventos_involucrados": 1,
+      "tipos_riesgo": [
+        "self_hedging"
+      ]
+    },
+    {
+      "usuario_id": "611",
+      "casos_total": 1,
+      "casos_multiusuario": 0,
+      "casos_self_hedging": 1,
+      "eventos_involucrados": 1,
+      "tipos_riesgo": [
+        "self_hedging"
+      ]
+    },
+    {
+      "usuario_id": "621",
+      "casos_total": 1,
+      "casos_multiusuario": 0,
+      "casos_self_hedging": 1,
+      "eventos_involucrados": 1,
+      "tipos_riesgo": [
+        "self_hedging"
+      ]
+    }
+  ],
+  "parametros_motor": {
+    "tolerancia_cobertura": 0.1,
+    "min_total_apostado": 0.0,
+    "max_apuestas_por_seleccion": 20,
+    "ratio_min_margen": 0.03,
+    "ratio_max_margen": 0.05,
+    "tol_abs": 5.0,
+    "k": 0.004,
+    "tol_max": null,
+    "modo_tolerancia": "hybrid"
+  }
+}
